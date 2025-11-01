@@ -1,0 +1,228 @@
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  color: #333;
+  background: #e2e9C0;
+}
+
+header {
+  background: #7AA95C;
+  color: white;
+  text-align: center;
+  padding: 2rem 1rem;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.2rem;
+}
+
+p {
+  font-size: 1.1rem;
+}
+
+h4 {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+header p {
+  margin-top: .5rem;
+  font-size: 1.1rem;
+}
+
+nav {
+  margin-top: 1.5rem;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 1rem;
+  font-weight: 600;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+.section {
+  padding: 3rem 1rem;
+  text-align: left;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.section h2 {
+  color: #7AA95C;
+  margin-bottom: 1rem;
+}
+
+.hero {
+  width: 100%;
+  max-height: 400px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.tarifs {
+  list-style: disc;
+  padding-left: 20px;       /* espace avant les points */
+  margin: 10px 0;    
+  font-size: 1.1rem;
+  line-height: 2rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+
+.grid img {
+  width: 100%;
+  border-radius: 6px;
+  height: 180px;
+  object-fit: cover;
+  transition: transform 0.3s;
+}
+
+.grid img:hover {
+  transform: scale(1.05);
+}
+
+footer {
+  background: #7AA95C;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.9rem;
+}
+
+#acces iframe {
+  width: 100%;
+  max-width: 100%;
+  height: 450px; /* ou la hauteur que tu veux */
+  border: 0;
+  border-radius: 6px; /* optionnel pour arrondir les coins */
+}
+
+#access iframe {
+  width: 100%;
+  max-width: 100%;
+  height: 450px; /* ou la hauteur que tu veux */
+  border: 0;
+  border-radius: 6px; /* optionnel pour arrondir les coins */
+}
+
+
+#photos .grid div {
+  text-align: center; /* centre tout le contenu dans chaque div */
+}
+
+#photos .grid div p {
+  margin-top: 0.5rem;
+  font-size: 0.95rem;
+}
+
+/* Bande blanche pleine largeur sous le texte, texte centré */
+.gdesc-wrap,
+.gdesc,
+.gdesc-inner {
+    background: rgba(255, 255, 255, 0.8) !important; /* blanc semi-transparent */
+    padding: 5px 0 !important;                       /* hauteur réduite, horizontal padding 0 */
+    width: 100% !important;                           /* prend toute la largeur de la photo */
+    text-align: center !important;  
+    align-items: center !important;                  /* texte centré */
+    position: absolute !important;
+    bottom: 0 !important;                             /* collé en bas de l'image */
+    left: 0 !important;
+    color: #2d5a27 !important;                        /* texte couleur camping */
+    font-family: 'Poppins', sans-serif !important;
+    font-size: 1rem !important;
+    border-radius: 0;                                 /* pas de coins arrondis */
+    box-shadow: none !important;                      /* supprime l'ombre */
+}
+
+/* Supprime les pseudo-éléments éventuels */
+.gdesc:before,
+.gdesc:after {
+    content: none !important;
+}
+
+/* Chaque image de la galerie */
+#photos .grid img {
+  width: 100%;          /* prend toute la largeur du conteneur */
+  height: 200px;        /* fixe la hauteur de toutes les images */
+  object-fit: cover;    /* recadre l'image pour remplir sans déformer */
+  border-radius: 6px;   /* coins arrondis */
+  transition: transform 0.3s;
+  cursor: pointer;
+}
+
+#photos .grid img:hover {
+  transform: scale(1.05); /* effet zoom au survol */
+}
+@media (max-width: 600px) {
+  #photos .grid img {
+    height: 150px; /* hauteur réduite sur petit écran */
+  }
+}
+
+
+/* Nav centrée sur desktop et mobile */
+header nav {
+  display: flex;
+  justify-content: center; /* centre horizontalement les liens */
+  gap: 20px;               /* espace entre les liens sur desktop */
+  flex-wrap: nowrap;       /* toujours sur une seule ligne */
+}
+
+/* Liens sur desktop */
+header nav a {
+  font-size: 1rem;         /* taille normale sur desktop */
+  flex-shrink: 0;          /* ne pas réduire les liens */
+  text-align: center;
+}
+
+/* Version mobile */
+@media (max-width: 600px) {
+  header nav {
+    gap: 8px;              /* espace réduit sur mobile */
+  }
+
+  header nav a {
+    font-size: 0.8rem;     /* texte plus petit pour tenir sur une ligne */
+    flex-shrink: 1;        /* les liens peuvent se réduire si besoin */
+  }
+}
+
+.section + .section {
+  margin-top: 0px;        /* espace entre 2 sections consécutives */
+}
+
+/* Sections */
+.section {
+  padding-top: 0px;     /* espace intérieur haut réduit */
+  padding-bottom: 0px;  /* espace intérieur bas réduit */
+  margin: 0 auto;        /* pas de marge verticale externe */
+}
+
+.lang-switch {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  background: #fff;
+  color: #333;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  padding: 5px 10px;
+  font-size: 0.9em;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.lang-switch:hover {
+  background: #f0f0f0;
+}
+
